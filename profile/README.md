@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>So AI Gateway.</strong> First, a solid API gateway. Then, the same rules for your AI agents.<br>
-  <sub>In early development, not ready for production yet.</sub>
+  <sub>Version 0.1 to try, not ready for production yet.</sub>
 </p>
 
 <br>
@@ -58,14 +58,14 @@ cd soaig-core
   </picture>
 </p>
 
-For a small setup, one gateway container and one YAML file are enough. [Read the architecture](https://soaig.org/architecture/).
+For a small setup, one gateway container and one YAML file are enough. The images are on Docker Hub: [`soaig-gateway`](https://hub.docker.com/r/ltoinel/soaig-gateway) and [`soaig-control-plane`](https://hub.docker.com/r/ltoinel/soaig-control-plane). [Read the architecture](https://soaig.org/architecture/).
 
 ## Roadmap
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Foundations: done. Gateway v0.1: in progress. Portal v1.0: planned. AI gateway: planned.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Foundations: done. Gateway v0.1: done. Portal v1.0: in progress. AI gateway: planned.">
   </picture>
 </p>
 
@@ -78,7 +78,7 @@ For a small setup, one gateway container and one YAML file are enough. [Read the
 | [**soaig-core**](https://github.com/soaig-org/soaig-core) | Gateway, control plane, command line and official plugins |
 | [**soaig-plugin-template**](https://github.com/soaig-org/soaig-plugin-template) | Start here to write a plugin |
 | [**soaig-docs**](https://github.com/soaig-org/soaig-docs) | Website and documentation |
-| [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, not started yet |
+| [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, in progress |
 
 ## Join in
 
