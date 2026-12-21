@@ -11,13 +11,17 @@ Thank you for your interest. Bug reports, documentation, plugins and code are al
 ## Pull requests
 
 1. Fork the repository and create a branch.
-2. Write the tests with the code. Line coverage stays above 95%, and CI checks it.
-3. Run the checks described in the README of the repository.
+2. Write the tests with the code. CI checks the coverage, always above 95%.
+3. Run the checks described in the README of the repository. `AGENTS.md` sums up its structure and its rules.
 4. Sign off your commits (see below) and open the pull request.
 
 Keep a pull request to one subject. Explain why the change is needed; the diff already shows what it does.
 
-Commit subjects are short and in the imperative mood, for example `Reject keys that have expired`.
+## Commit messages
+
+They follow [Conventional Commits](https://www.conventionalcommits.org/), in 72 characters at most, for example `fix: reject keys that have expired`. The types are feat, fix, docs, test, refactor, perf, build, ci and chore.
+
+Each repository has Git hooks that check this, the format and the absence of secrets. Install [lefthook](https://github.com/evilmartians/lefthook), then run `lefthook install` once.
 
 ## Sign your work
 
