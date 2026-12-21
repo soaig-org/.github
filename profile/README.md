@@ -1,53 +1,47 @@
 <p align="center">
+  <a href="https://soaig.org"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/banner.svg" width="100%" alt="Soaig. All your APIs. One door. The native, minimalist and open source AI gateway"></a>
+</p>
+
+<p align="center">
+  <a href="https://soaig.org/getting-started/"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/button-start.svg" height="40" alt="Get started"></a>&nbsp;
+  <a href="https://soaig.org/docs/"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/button-docs.svg" height="40" alt="Documentation"></a>&nbsp;
+  <a href="https://discord.gg/WNWESv4jex"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/button-discord.svg" height="40" alt="Discord"></a>
+</p>
+
+<p align="center">
+  <strong>So AI Gateway.</strong> First, a solid API gateway. Then, the same rules for your AI agents.<br>
+  <sub>In early development, not ready for production yet.</sub>
+</p>
+
+<br>
+
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/soaig-logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/soaig-logo.svg" width="140" alt="Soaig, the marmoset">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-dark.svg">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-light.svg" width="100%" alt="Web apps, mobile apps and partners reach your APIs through Soaig, which checks identity, rights and quotas and measures the traffic. Next: AI agents, MCP servers and LLM providers.">
   </picture>
 </p>
 
-<h1 align="center">Soaig</h1>
-
-<p align="center">
-  <strong>The minimalist, AI-native gateway. Open source.</strong><br>
-  Manage your APIs. Open them to agents. Keep control of both.
-</p>
-
-<p align="center">
-  <em>Soaig stands for “So AI Gateway”.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/soaig-org/soaig-core">Source</a> ·
-  <a href="https://github.com/soaig-org/soaig-core/issues">Issues</a> ·
-  <a href="https://github.com/soaig-org/.github/blob/main/CONTRIBUTING.md">Contribute</a> ·
-  <a href="https://discord.gg/WNWESv4jex">Discord</a> ·
-  <a href="https://github.com/sponsors/ltoinel">Sponsor</a>
-</p>
-
----
-
 ## Why Soaig
 
-Your APIs already have authentication, quotas and logs. AI agents should go through the same door, not around it.
-
-- 🐒 **Small and fast.** A marmoset, not a gorilla. Requests are served from memory: no database and no control plane call on the way.
-- 🧱 **Proven foundations.** NGINX and OpenResty underneath, Lua plugins on top, in the spirit of Kong.
-- 🔌 **API first.** Every setting goes through a documented REST API, or a YAML file kept in Git.
-- 🛟 **Stable by design.** Gateways keep serving their last configuration when the control plane is down.
-- 🔓 **Fully open source.** Gateway, control plane, plugins and portal under Apache 2.0. No enterprise-only core.
-- 🤖 **AI ready, next on the roadmap.** Turn a managed API into an MCP server, with the same keys, quotas and logs.
-
-## How it works
-
-```
-        CLI, Git or    ──►  Control plane  ──►  Gateways        ──►  Your APIs
-        admin portal        REST API (Go)       OpenResty + Lua
-                            PostgreSQL          no database
-```
-
-Gateways receive signed configuration snapshots over mTLS. For a small setup, one gateway container and one YAML file are enough.
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong>Small and fast</strong><br>A marmoset, not a gorilla. Requests are served from memory, without any call to a database.</td>
+    <td width="50%" valign="top"><strong>Stable by design</strong><br>Gateways keep serving their last configuration when the control plane is down.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Proven foundations</strong><br>NGINX and OpenResty underneath, Lua plugins on top, in the spirit of Kong.</td>
+    <td valign="top"><strong>API first</strong><br>Every setting goes through a documented REST API, or a YAML file kept in Git.</td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>Fully open source</strong><br>Gateway, control plane, plugins and portal under Apache 2.0. No enterprise-only core.</td>
+    <td valign="top"><strong>AI, next on the roadmap</strong><br>Turn a managed API into an MCP server, with the same keys, quotas and logs.</td>
+  </tr>
+</table>
 
 ## Try it
+
+Docker is the only requirement.
 
 ```bash
 git clone https://github.com/soaig-org/soaig-core
@@ -55,27 +49,37 @@ cd soaig-core
 ./start.sh
 ```
 
-Docker is the only requirement.
+## How it works
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/architecture-dark.svg">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/architecture-light.svg" width="100%" alt="Clients reach your APIs through the gateways, built on OpenResty and Lua, without a database. The control plane, in Go with PostgreSQL, sends them signed snapshots of the configuration over mTLS.">
+  </picture>
+</p>
+
+For a small setup, one gateway container and one YAML file are enough. [Read the architecture](https://soaig.org/architecture/).
+
+## Roadmap
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-dark.svg">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Foundations: done. Gateway v0.1: in progress. Portal v1.0: planned. AI gateway: planned.">
+  </picture>
+</p>
+
+[See what each step contains](https://soaig.org/roadmap/).
 
 ## Repositories
 
 | Repository | What it is |
 | --- | --- |
-| [soaig-core](https://github.com/soaig-org/soaig-core) | Gateway, control plane, command line and official plugins |
-| [soaig-plugin-template](https://github.com/soaig-org/soaig-plugin-template) | Start here to write a plugin |
-| [soaig-docs](https://github.com/soaig-org/soaig-docs) | Website and documentation |
-| [soaig-portal](https://github.com/soaig-org/soaig-portal) | Admin portal, not started yet |
-
-## Project status
-
-Soaig is in early development and not ready for production. This is the best time to shape it.
-
-| Step | Content |
-| --- | --- |
-| **Now** | Gateway, plugin engine, Admin API, configuration sync |
-| **v1.0** | Admin portal, access control, audit log, Helm chart, plugin marketplace, WAF |
-| **Then** | MCP servers from your APIs, LLM proxy with budgets and quotas |
+| [**soaig-core**](https://github.com/soaig-org/soaig-core) | Gateway, control plane, command line and official plugins |
+| [**soaig-plugin-template**](https://github.com/soaig-org/soaig-plugin-template) | Start here to write a plugin |
+| [**soaig-docs**](https://github.com/soaig-org/soaig-docs) | Website and documentation |
+| [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, not started yet |
 
 ## Join in
 
-Come and talk on [Discord](https://discord.gg/WNWESv4jex). Issues, ideas and pull requests are welcome: read the [contribution guide](https://github.com/soaig-org/.github/blob/main/CONTRIBUTING.md). To report a vulnerability, follow the [security policy](https://github.com/soaig-org/.github/blob/main/SECURITY.md). To support the work, [become a sponsor](https://github.com/sponsors/ltoinel).
+This is the best time to shape Soaig. Come and talk on [Discord](https://discord.gg/WNWESv4jex), [open an issue](https://github.com/soaig-org/soaig-core/issues) or read the [contribution guide](https://github.com/soaig-org/.github/blob/main/CONTRIBUTING.md). Vulnerabilities go through the [security policy](https://github.com/soaig-org/.github/blob/main/SECURITY.md). You can also [sponsor the work](https://github.com/sponsors/ltoinel).

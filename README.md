@@ -5,6 +5,7 @@ Shared files of the Soaig organization. GitHub applies them to every repository 
 | File | Role |
 | --- | --- |
 | [profile/README.md](profile/README.md) | Public page of the organization |
+| [assets/profile](assets/profile) | Images of that page, drawn by `generate.py` |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Expected behavior |
 | [SECURITY.md](SECURITY.md) | How to report a vulnerability |
