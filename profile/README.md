@@ -8,8 +8,12 @@
 <h1 align="center">Soaig</h1>
 
 <p align="center">
-  <strong>The open source API gateway, built for humans, services and AI agents.</strong><br>
+  <strong>The minimalist, AI-native gateway. Open source.</strong><br>
   Manage your APIs. Open them to agents. Keep control of both.
+</p>
+
+<p align="center">
+  <em>Soaig stands for “So AI Gateway”.</em>
 </p>
 
 <p align="center">
