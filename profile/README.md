@@ -20,6 +20,7 @@
   <a href="https://github.com/soaig-org/soaig-core">Source</a> ·
   <a href="https://github.com/soaig-org/soaig-core/issues">Issues</a> ·
   <a href="https://github.com/soaig-org/.github/blob/main/CONTRIBUTING.md">Contribute</a> ·
+  <a href="https://discord.gg/WNWESv4jex">Discord</a> ·
   <a href="https://github.com/sponsors/ltoinel">Sponsor</a>
 </p>
 
@@ -77,4 +78,4 @@ Soaig is in early development and not ready for production. This is the best tim
 
 ## Join in
 
-Issues, ideas and pull requests are welcome: read the [contribution guide](https://github.com/soaig-org/.github/blob/main/CONTRIBUTING.md). To report a vulnerability, follow the [security policy](https://github.com/soaig-org/.github/blob/main/SECURITY.md). To support the work, [become a sponsor](https://github.com/sponsors/ltoinel).
+Come and talk on [Discord](https://discord.gg/WNWESv4jex). Issues, ideas and pull requests are welcome: read the [contribution guide](https://github.com/soaig-org/.github/blob/main/CONTRIBUTING.md). To report a vulnerability, follow the [security policy](https://github.com/soaig-org/.github/blob/main/SECURITY.md). To support the work, [become a sponsor](https://github.com/sponsors/ltoinel).
