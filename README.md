@@ -1,5 +1,8 @@
 # soaig-org/.github
 
+[![Product: Soaig](https://img.shields.io/badge/product-Soaig-1B1F3B)](https://soaig.org)
+[![CI](https://github.com/soaig-org/.github/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/soaig-org/.github/actions/workflows/ci.yml?query=branch%3Amain)
+
 Shared files of the Soaig organization. GitHub applies them to every repository that does not have its own.
 
 | File | Role |
