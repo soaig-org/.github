@@ -139,20 +139,20 @@ def door(mode, theme):
     body = ""
     for index, (_, y) in enumerate(left):
         end = 150 + index * 38
-        body += line(f"M222 {y + 26}C280 {y + 26} 280 {end} 338 {end}", theme, index == 3, None if index == 3 else index * 1.1)
+        body += line(f"M222 {y + 26}C280 {y + 26} 280 {end} 338 {end}", theme, delay=index * 1.1)
     for index, (_, y) in enumerate(right):
         start = 130 + index * 34
-        body += line(f"M542 {start}C600 {start} 600 {y + 26} 658 {y + 26}", theme, index > 2, None if index > 2 else 0.6 + index * 1.2)
+        body += line(f"M542 {start}C600 {start} 600 {y + 26} 658 {y + 26}", theme, index == 3, None if index == 3 else 0.6 + index * 1.2)
     for index, (title, y) in enumerate(left):
-        body += box(2, y, 220, 52, title, theme, dashed=index == 3)
+        body += box(2, y, 220, 52, title, theme)
     for index, (title, y) in enumerate(right):
-        body += box(658, y, 220, 52, title, theme, dashed=index > 2)
+        body += box(658, y, 220, 52, title, theme, dashed=index == 3)
     body += gate(338, 26, 204, 344, theme) + logo(375, 32, 130) + name(440, 186, 28)
     for index, title in enumerate(("Identity", "Rights", "Quotas", "Metrics")):
         y = 206 + index * 38
         body += f'<rect x="362" y="{y}" width="156" height="31" rx="15.5" fill="#262B52"/>' + label(title, 440, y + 21.5, 17, "#FFFFFF")
-    body += line("M322 412H366", theme, True) + label("Next: the AI gateway", 380, 418, 18, theme["soft"], anchor="start")
-    save(f"one-door-{mode}.svg", 880, 430, "Web apps, mobile apps, partners and, next, AI agents reach your APIs through Soaig", body)
+    body += line("M322 412H366", theme, True) + label("Planned", 380, 418, 18, theme["soft"], anchor="start")
+    save(f"one-door-{mode}.svg", 880, 430, "Web apps, mobile apps, partners and AI agents reach your APIs and your LLM providers through Soaig", body)
 
 
 def architecture(mode, theme):
@@ -171,14 +171,14 @@ def architecture(mode, theme):
 
 
 def roadmap(mode, theme):
-    steps = [("Foundations", "Done"), ("Gateway v0.1", "Done"), ("Portal v1.0", "In progress"), ("AI gateway", "Planned")]
-    body = f'<path d="M110 24H550" stroke="{ORANGE}" stroke-width="3"/><path d="M550 24H770" stroke="{theme["line"]}" stroke-width="3" stroke-dasharray="6 6"/>'
+    steps = [("Gateway v0.1", "Done"), ("Portal v0.2", "Done"), ("AI gateway v0.3", "Done"), ("WAF", "Next"), ("Marketplace", "Planned")]
+    body = f'<path d="M96 24H612" stroke="{ORANGE}" stroke-width="3"/><path d="M612 24H784" stroke="{theme["line"]}" stroke-width="3" stroke-dasharray="6 6"/>'
     for index, (title, state) in enumerate(steps):
-        x = 110 + index * 220
-        fill = ORANGE if index < 2 else theme["box"]
-        body += f'<circle cx="{x}" cy="24" r="10" fill="{fill}" stroke="{ORANGE if index < 3 else theme["line"]}" stroke-width="3"/>'
-        body += label(title, x, 68, 21, theme["text"], weight=600) + label(state, x, 95, 17, theme["soft"])
-    save(f"roadmap-{mode}.svg", 880, 108, "Foundations: done. Gateway v0.1: done. Portal v1.0: in progress. AI gateway: planned.", body)
+        x = 96 + index * 172
+        fill = ORANGE if index < 3 else theme["box"]
+        body += f'<circle cx="{x}" cy="24" r="10" fill="{fill}" stroke="{ORANGE if index < 4 else theme["line"]}" stroke-width="3"/>'
+        body += label(title, x, 68, 20, theme["text"], weight=600) + label(state, x, 95, 17, theme["soft"])
+    save(f"roadmap-{mode}.svg", 880, 108, "Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF: next. Marketplace: planned.", body)
 
 
 banner()

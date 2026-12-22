@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <strong>So AI Gateway.</strong> First, a solid API gateway. Then, the same rules for your AI agents.<br>
-  <sub>Version 0.2 to try, not ready for production yet.</sub>
+  <strong>So AI Gateway.</strong> A solid API gateway, and the same rules for your AI agents.<br>
+  <sub>Version 0.3 to try, not ready for production yet.</sub>
 </p>
 
 <br>
@@ -18,7 +18,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-light.svg" width="100%" alt="Web apps, mobile apps and partners reach your APIs through Soaig, which checks identity, rights and quotas and measures the traffic. Next: AI agents, MCP servers and LLM providers.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-light.svg" width="100%" alt="Web apps, mobile apps, partners and AI agents reach your APIs and your LLM providers through Soaig, which checks identity, rights and quotas and measures the traffic. Planned: your existing MCP servers.">
   </picture>
 </p>
 
@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <td valign="top"><strong>Fully open source</strong><br>Gateway, control plane, plugins and portal under Apache 2.0. No enterprise-only core.</td>
-    <td valign="top"><strong>AI, next on the roadmap</strong><br>Turn a managed API into an MCP server, with the same keys, quotas and logs.</td>
+    <td valign="top"><strong>Ready for AI agents</strong><br>Turn an API into tools for agents over MCP. Call LLM providers with a token budget for each consumer.</td>
   </tr>
 </table>
 
@@ -65,7 +65,7 @@ For a small setup, one gateway container and one YAML file are enough. The image
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Foundations: done. Gateway v0.1: done. Portal v1.0: in progress. AI gateway: planned.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF: next. Marketplace: planned.">
   </picture>
 </p>
 
