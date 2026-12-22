@@ -79,6 +79,7 @@ For a small setup, one gateway container and one YAML file are enough. The image
 | [**soaig-plugin-template**](https://github.com/soaig-org/soaig-plugin-template) | Start here to write a plugin |
 | [**soaig-docs**](https://github.com/soaig-org/soaig-docs) | Website and documentation |
 | [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, shipped in the control plane |
+| [**soaig-charts**](https://github.com/soaig-org/soaig-charts) | Helm chart, to install Soaig on Kubernetes |
 
 ## Join in
 
