@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>So AI Gateway.</strong> First, a solid API gateway. Then, the same rules for your AI agents.<br>
-  <sub>Version 0.1 to try, not ready for production yet.</sub>
+  <sub>Version 0.2 to try, not ready for production yet.</sub>
 </p>
 
 <br>
@@ -78,7 +78,7 @@ For a small setup, one gateway container and one YAML file are enough. The image
 | [**soaig-core**](https://github.com/soaig-org/soaig-core) | Gateway, control plane, command line and official plugins |
 | [**soaig-plugin-template**](https://github.com/soaig-org/soaig-plugin-template) | Start here to write a plugin |
 | [**soaig-docs**](https://github.com/soaig-org/soaig-docs) | Website and documentation |
-| [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, in progress |
+| [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, shipped in the control plane |
 
 ## Join in
 
