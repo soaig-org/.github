@@ -30,7 +30,7 @@
     <td width="50%" valign="top"><strong>Stable by design</strong><br>Gateways keep serving their last configuration when the control plane is down.</td>
   </tr>
   <tr>
-    <td valign="top"><strong>Proven foundations</strong><br>NGINX and OpenResty underneath, Lua plugins on top, in the spirit of Kong.</td>
+    <td valign="top"><strong>Proven foundations</strong><br>NGINX and OpenResty underneath, Lua plugins on top.</td>
     <td valign="top"><strong>API first</strong><br>Every setting goes through a documented REST API, or a YAML file kept in Git.</td>
   </tr>
   <tr>
