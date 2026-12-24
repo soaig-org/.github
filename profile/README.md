@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>So AI Gateway.</strong> A solid API gateway, and the same rules for your AI agents.<br>
-  <sub>Version 0.4 to try, not ready for production yet.</sub>
+  <sub>Version 0.5 to try, not ready for production yet.</sub>
 </p>
 
 <br>
@@ -65,7 +65,7 @@ For a small setup, one gateway container and one YAML file are enough. The image
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Marketplace: next.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace: next.">
   </picture>
 </p>
 
