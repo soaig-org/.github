@@ -10,7 +10,7 @@
 
 <p align="center">
   <strong>So AI Gateway.</strong> A solid API gateway, and the same rules for your AI agents.<br>
-  <sub>Version 0.5 to try, not ready for production yet.</sub>
+  <sub>Version 0.5 to try, not ready for production before 1.0.</sub>
 </p>
 
 <br>
