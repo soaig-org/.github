@@ -122,7 +122,7 @@ def banner():
     # The gradient is in the space of the page: the text is a mask, not a fill
     door = label("One door.", 440, 334, 66, "#FFFFFF", weight=600, spacing=-0.035)
     body += f'<mask id="m">{door}</mask><rect x="200" y="270" width="480" height="90" fill="url(#t)" mask="url(#m)"/>'
-    body += label("The native, minimalist and open source AI gateway", 440, 388, 23, "#C9CDE6", weight=400)
+    body += label("The native, open source 3A gateway: API / AI / APP", 440, 388, 23, "#C9CDE6", weight=400)
     save("banner.svg", 880, 430, "Soaig. All your APIs. One door.", body)
 
 
@@ -148,9 +148,9 @@ def door(mode, theme):
     for index, (title, y) in enumerate(right):
         body += box(658, y, 220, 52, title, theme, dashed=index == 3)
     body += gate(338, 26, 204, 344, theme) + logo(375, 32, 130) + name(440, 186, 28)
-    for index, title in enumerate(("Identity", "Rights", "Quotas", "Metrics")):
-        y = 206 + index * 38
-        body += f'<rect x="362" y="{y}" width="156" height="31" rx="15.5" fill="#262B52"/>' + label(title, 440, y + 21.5, 17, "#FFFFFF")
+    for index, title in enumerate(("Identity", "Rights", "WAF", "Quotas", "Metrics")):
+        y = 204 + index * 32
+        body += f'<rect x="362" y="{y}" width="156" height="27" rx="13.5" fill="#262B52"/>' + label(title, 440, y + 19.5, 17, "#FFFFFF")
     body += line("M322 412H366", theme, True) + label("Planned", 380, 418, 18, theme["soft"], anchor="start")
     save(f"one-door-{mode}.svg", 880, 430, "Web apps, mobile apps, partners and AI agents reach your APIs and your LLM providers through Soaig", body)
 

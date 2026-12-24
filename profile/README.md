@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://soaig.org"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/banner.svg" width="100%" alt="Soaig. All your APIs. One door. The native, minimalist and open source AI gateway"></a>
+  <a href="https://soaig.org"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/banner.svg" width="100%" alt="Soaig. All your APIs. One door. The native, minimalist and open source 3A gateway: API / AI / APP"></a>
 </p>
 
 <p align="center">
@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <strong>So AI Gateway.</strong> A solid API gateway, and the same rules for your AI agents.<br>
+  <strong>The 3A gateway: API / AI / APP.</strong><br>
+  One door for your APIs, for your AI agents and LLM providers, and for the MCP Apps of your chat applications.<br>
   <sub>Version 0.5 to try, not ready for production before 1.0.</sub>
 </p>
 
@@ -18,13 +19,16 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-light.svg" width="100%" alt="Web apps, mobile apps, partners and AI agents reach your APIs and your LLM providers through Soaig, which checks identity, rights and quotas and measures the traffic. Planned: your existing MCP servers.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/one-door-light.svg" width="100%" alt="Web apps, mobile apps, partners and AI agents reach your APIs and your LLM providers through Soaig, which checks identity and rights, stops attacks, applies quotas and measures the traffic. Planned: your existing MCP servers.">
   </picture>
 </p>
 
 ## Why Soaig
 
 <table>
+  <tr>
+    <td colspan="2" valign="top"><strong>A web application firewall inside</strong><br>It recognizes attacks such as SQL injections and scripts with the rules of the OWASP Core Rule Set, run by an engine in Rust. Start by detecting, then block. <a href="https://soaig.org/plugins/security/#waf">See how it works</a>.</td>
+  </tr>
   <tr>
     <td width="50%" valign="top"><strong>Small and fast</strong><br>A marmoset, not a gorilla. Requests are served from memory, without any call to a database.</td>
     <td width="50%" valign="top"><strong>Stable by design</strong><br>Gateways keep serving their last configuration when the control plane is down.</td>
