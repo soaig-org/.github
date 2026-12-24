@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://soaig.org"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/banner.svg" width="100%" alt="Soaig. All your APIs. One door. The native, minimalist and open source AI gateway"></a>
+  <a href="https://soaig.org"><img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/banner.svg" width="100%" alt="Soaig. All your APIs. One door. The native, minimalist and open source 3A gateway: API / AI / APP"></a>
 </p>
 
 <p align="center">
@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <strong>So AI Gateway.</strong> A solid API gateway, and the same rules for your AI agents.<br>
+  <strong>The 3A gateway: API / AI / APP.</strong><br>
+  One door for your APIs, for your AI agents and LLM providers, and for the MCP Apps of your chat applications.<br>
   <sub>Version 0.5 to try, not ready for production before 1.0.</sub>
 </p>
 

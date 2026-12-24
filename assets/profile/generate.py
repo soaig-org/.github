@@ -122,7 +122,7 @@ def banner():
     # The gradient is in the space of the page: the text is a mask, not a fill
     door = label("One door.", 440, 334, 66, "#FFFFFF", weight=600, spacing=-0.035)
     body += f'<mask id="m">{door}</mask><rect x="200" y="270" width="480" height="90" fill="url(#t)" mask="url(#m)"/>'
-    body += label("The native, minimalist and open source AI gateway", 440, 388, 23, "#C9CDE6", weight=400)
+    body += label("The native, open source 3A gateway: API / AI / APP", 440, 388, 23, "#C9CDE6", weight=400)
     save("banner.svg", 880, 430, "Soaig. All your APIs. One door.", body)
 
 
