@@ -171,14 +171,15 @@ def architecture(mode, theme):
 
 
 def roadmap(mode, theme):
-    steps = [("Gateway v0.1", "Done"), ("Portal v0.2", "Done"), ("AI gateway v0.3", "Done"), ("WAF v0.4", "Done"), ("Protection v0.5", "Done"), ("Marketplace", "Next")]
-    body = f'<path d="M80 24H800" stroke="{ORANGE}" stroke-width="3"/>'
+    steps = [("Gateway", "v0.1"), ("Portal", "v0.2"), ("AI gateway", "v0.3"), ("WAF", "v0.4"), ("Protection", "v0.5"), ("Marketplace", "v0.6"), ("Certificates", "Next"), ("Version 1.0", "Planned")]
+    body = f'<path d="M55 24H825" stroke="{ORANGE}" stroke-width="3"/>'
     for index, (title, state) in enumerate(steps):
-        x = 80 + index * 144
-        fill = ORANGE if state == "Done" else theme["box"]
+        x = 55 + index * 110
+        fill = ORANGE if state.startswith("v") else theme["box"]
         body += f'<circle cx="{x}" cy="24" r="10" fill="{fill}" stroke="{ORANGE}" stroke-width="3"/>'
-        body += label(title, x, 68, 17, theme["text"], weight=600) + label(state, x, 95, 17, theme["soft"])
-    save(f"roadmap-{mode}.svg", 880, 108, "Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace: next.", body)
+        detail = f"{state}, done" if state.startswith("v") else state
+        body += label(title, x, 68, 16, theme["text"], weight=600) + label(detail, x, 95, 16, theme["soft"])
+    save(f"roadmap-{mode}.svg", 880, 108, "Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Certificates: next. Version 1.0: planned.", body)
 
 
 banner()
