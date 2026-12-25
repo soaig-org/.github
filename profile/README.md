@@ -30,6 +30,9 @@
     <td colspan="2" valign="top"><strong>A web application firewall inside</strong><br>It recognizes attacks such as SQL injections and scripts with the rules of the OWASP Core Rule Set, run by an engine in Rust. Start by detecting, then block. <a href="https://soaig.org/waf/">See how it works</a>.</td>
   </tr>
   <tr>
+    <td colspan="2" valign="top"><strong>Secure by design, encryption first</strong><br>Between the gateways and the control plane, encryption is always on: TLS 1.3, a certificate on both sides, a signed configuration. The exchange of the keys is already made to resist quantum computers, with recent clients. <a href="https://soaig.org/security/">See how Soaig is protected</a>.</td>
+  </tr>
+  <tr>
     <td width="50%" valign="top"><strong>Small and fast</strong><br>A marmoset, not a gorilla. Requests are served from memory, without any call to a database.</td>
     <td width="50%" valign="top"><strong>Stable by design</strong><br>Gateways keep serving their last configuration when the control plane is down.</td>
   </tr>
