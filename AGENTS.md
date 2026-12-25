@@ -10,6 +10,7 @@ Shared files of the organization that builds [Soaig](https://github.com/soaig-or
 | `assets/profile/` | Images of that page, drawn by `generate.py` |
 | `assets/` | Logos, and the social previews of the repositories |
 | `CONTRIBUTING.md`, `SECURITY.md`, `SUPPORT.md`, `CODE_OF_CONDUCT.md` | Community files |
+| `GOVERNANCE.md`, `MAINTAINERS.md`, `ADOPTERS.md` | Who decides, who maintains, who uses Soaig. Never add a person or a user without their agreement |
 | `ISSUE_TEMPLATE/`, `PULL_REQUEST_TEMPLATE.md` | Issue and pull request forms |
 
 ## Rules of this repository
