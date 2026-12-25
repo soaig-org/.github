@@ -11,7 +11,7 @@
 <p align="center">
   <strong>The 3A gateway: API / AI / APP.</strong><br>
   One door for your APIs, for your AI agents and LLM providers, and for the MCP Apps of your chat applications.<br>
-  <sub>Version 0.6 to try, not ready for production before 1.0.</sub>
+  <sub>Version 0.7 to try, not ready for production before 1.0.</sub>
 </p>
 
 <br>
@@ -69,7 +69,7 @@ For a small setup, one gateway container and one YAML file are enough. The image
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Certificates: next. Version 1.0: planned.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Teams and budgets v0.7: done. Certificates: next. Version 1.0: planned.">
   </picture>
 </p>
 
