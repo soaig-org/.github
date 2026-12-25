@@ -4,4 +4,4 @@ These people review and merge the changes of every repository of [soaig-org](htt
 
 | Maintainer | GitHub ID | Company/Organization |
 | --- | --- | --- |
-| Ludovic Toinel | [@ltoinel](https://github.com/ltoinel) | To be confirmed |
+| Ludovic Toinel | [@ltoinel](https://github.com/ltoinel) | Independent |
