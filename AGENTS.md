@@ -1,6 +1,6 @@
 # soaig-org/.github, instructions for coding agents
 
-Shared files of the organization that builds [Soaig](https://github.com/soaig-org/soaig-core), an open source API gateway first, an AI gateway next. GitHub applies them to every repository that does not have its own.
+Shared files of the organization that builds [Soaig](https://github.com/soaig-org/soaig-core), the minimalist, open source API Gateway + APP Gateway + AI Gateway + WAF. GitHub applies them to every repository that does not have its own.
 
 ## Structure
 
