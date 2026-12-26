@@ -171,7 +171,7 @@ def architecture(mode, theme):
 
 
 def roadmap(mode, theme):
-    steps = [("Gateway", "v0.1"), ("Portal", "v0.2"), ("AI gateway", "v0.3"), ("WAF", "v0.4"), ("Protection", "v0.5"), ("Marketplace", "v0.6"), ("Budgets", "v0.7"), ("Certificates", "Next"), ("Version 1.0", "Planned")]
+    steps = [("Gateway", "v0.2"), ("AI gateway", "v0.3"), ("WAF", "v0.4"), ("Protection", "v0.5"), ("Marketplace", "v0.6"), ("Budgets", "v0.7"), ("Certificates", "Next"), ("Integrations", "Planned"), ("Version 1.0", "Planned")]
     body = f'<path d="M50 24H830" stroke="{ORANGE}" stroke-width="3"/>'
     for index, (title, state) in enumerate(steps):
         x = 50 + index * 97.5
@@ -179,7 +179,7 @@ def roadmap(mode, theme):
         body += f'<circle cx="{x}" cy="24" r="10" fill="{fill}" stroke="{ORANGE}" stroke-width="3"/>'
         detail = f"{state}, done" if state.startswith("v") else state
         body += label(title, x, 68, 15, theme["text"], weight=600) + label(detail, x, 94, 15, theme["soft"])
-    save(f"roadmap-{mode}.svg", 880, 108, "Gateway v0.1: done. Portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Teams and budgets v0.7: done. Certificates: next. Version 1.0: planned.", body)
+    save(f"roadmap-{mode}.svg", 880, 108, "Gateway and portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Teams and budgets v0.7: done. Certificates: next. Integrations: planned. Version 1.0: planned.", body)
 
 
 banner()
