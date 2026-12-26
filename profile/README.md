@@ -11,7 +11,7 @@
 <p align="center">
   <strong>The 3A gateway: API / AI / APP.</strong><br>
   One door for your APIs, for your AI agents and LLM providers, and for the MCP Apps of your chat applications.<br>
-  <sub>Version 0.7 to try, not ready for production before 1.0.</sub>
+  <sub>Version 0.8 to try, not ready for production before 1.0.</sub>
 </p>
 
 <br>
