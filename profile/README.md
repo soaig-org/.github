@@ -72,7 +72,7 @@ For a small setup, one gateway container and one YAML file are enough. The image
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-dark.svg">
-    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway and portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Teams and budgets v0.7: done. Certificates and Kubernetes v0.8: done. Integrations v0.9: done. Gateway API and keys v0.10: done. Version 1.0: next.">
+    <img src="https://raw.githubusercontent.com/soaig-org/.github/main/assets/profile/roadmap-light.svg" width="100%" alt="Gateway and portal v0.2: done. AI gateway v0.3: done. WAF v0.4: done. Protection and costs v0.5: done. Marketplace v0.6: done. Teams and budgets v0.7: done. Certificates and Kubernetes v0.8: done. Integrations v0.9: done. Keys and HTTPS v0.10: done. Version 1.0: next.">
   </picture>
 </p>
 
