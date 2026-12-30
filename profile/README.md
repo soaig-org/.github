@@ -82,12 +82,14 @@ For a small setup, one gateway container and one YAML file are enough. The image
 
 | Repository | What it is |
 | --- | --- |
-| [**soaig-core**](https://github.com/soaig-org/soaig-core) | Gateway, control plane, command line and official plugins |
-| [**soaig-marketplace**](https://github.com/soaig-org/soaig-marketplace) | Catalog of the plugins that the portal installs |
+| [**soaig-core**](https://github.com/soaig-org/soaig-core) | Gateway, control plane, command line and the essential plugins |
+| [**soaig-marketplace**](https://github.com/soaig-org/soaig-marketplace) | The other official plugins, and the catalog that the portal installs them from |
 | [**soaig-plugin-template**](https://github.com/soaig-org/soaig-plugin-template) | Start here to write a plugin |
 | [**soaig-docs**](https://github.com/soaig-org/soaig-docs) | Website and documentation |
 | [**soaig-portal**](https://github.com/soaig-org/soaig-portal) | Admin portal, shipped in the control plane |
 | [**soaig-charts**](https://github.com/soaig-org/soaig-charts) | Helm chart, to install Soaig on Kubernetes |
+| [**soaig-demo**](https://github.com/soaig-org/soaig-demo) | Public demonstration, online on [demo.soaig.org](https://demo.soaig.org) |
+| [**soaig-bench**](https://github.com/soaig-org/soaig-bench) | Scripts that measure Soaig and compare it with other gateways |
 
 ## Join in
 
