@@ -65,7 +65,7 @@ cd soaig-core
   </picture>
 </p>
 
-For a small setup, one gateway container and one YAML file are enough. The images are on Docker Hub: [`soaig-gateway`](https://hub.docker.com/r/ltoinel/soaig-gateway) and [`soaig-control-plane`](https://hub.docker.com/r/ltoinel/soaig-control-plane). [Read the architecture](https://soaig.org/architecture/).
+For a small setup, one gateway container and one YAML file are enough. The images are on the registry of GitHub: [`soaig-gateway`](https://github.com/soaig-org/soaig-core/pkgs/container/soaig-gateway) and [`soaig-control-plane`](https://github.com/soaig-org/soaig-core/pkgs/container/soaig-control-plane). [Read the architecture](https://soaig.org/architecture/).
 
 ## Roadmap
 
